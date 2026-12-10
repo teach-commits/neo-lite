@@ -5,7 +5,7 @@
   const joinButton = document.getElementById("joinButton");
   const yearEl = document.getElementById("year");
 
-  const redirectDelay = 10;
+  const redirectDelay = 60;
   let remaining = redirectDelay;
   let redirected = false;
 
